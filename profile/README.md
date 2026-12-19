@@ -1,44 +1,34 @@
-# Knowledge Growth
+# Anthrodata Research
 
-*A study by [Anthrodata Research](https://github.com/anthrodata)*
+**Open data on the human story.**
 
-## Research question
+Anthrodata Research is an independent, open research initiative exploring humanity's past, present and future through data: our history, science, medicine and technology, studied as one species.
 
-**How has humanity's scientific knowledge grown and spread since 1900, and what has AI changed?**
+## Mission
 
-## Why it matters
+To explore humanity's past, present and future through open data, studied as one species, with every dataset and method open for anyone to check.
 
-Science is one of humanity's shared achievements. Understanding how fast it grows, which fields lead, and whether new knowledge reaches everyone helps us see where humanity is heading, and who might be left behind.
+## Research areas
 
-## Data
-
-- **[OpenAlex](https://openalex.org)**: an open catalogue of hundreds of millions of research works (CC0 licence)
-
-## Planned analyses
-
-1. Growth of published research per year, 1900 to today
-2. Growth by field (medicine, physics, biology, social sciences, humanities, computer science, and more)
-3. The spread of AI and machine learning across fields since 2010
-4. Where research is produced, and whether that is changing over time
-
-## Status
-
-🟡 Just started (December 2026)
-
-## Repository structure (planned)
-
-```
-knowledge-growth/
-├── notebooks/   # analysis notebooks (Google Colab)
-├── data/        # small processed datasets (large raw data is not stored here)
-├── figures/     # charts used in posts and reports
-└── README.md
-```
+1. **Human history in data**: how humanity has changed over centuries (population, knowledge, health, migration, ideas)
+2. **Science and technology**: how knowledge is made and spread, including the role of AI
+3. **Medicine and health**: whether healing and medical research reach all humans
+4. **Globalisation and culture**: how connection changes human life, through an anthropology lens
 
 ## Principles
 
-All code and processed data are open. Limitations are documented with every result. Corrections are welcome: please open an issue.
+- **Everything open**: all data, code and methods are public
+- **Independent**: no funder, government or company shapes our conclusions; any funding is disclosed
+- **Follow the evidence**: even when it surprises us
+- **Humanity as one**: no bias toward any country, culture or group
+- **Honest about limits**: we always say what the data cannot tell us
+- **Correct in public**: if we get something wrong, we say so openly
 
-## Licence
+## Current study
 
-Code: MIT · Data and text: CC BY 4.0
+**[knowledge-growth](https://github.com/anthrodata/knowledge-growth)**: How has humanity's scientific knowledge grown and spread since 1900, and what has AI changed?
+
+## Founder
+
+Ansuman Jaiswal, Data Science, James Cook University Singapore
+[LinkedIn](https://www.linkedin.com/in/ansuman-jaiswal-4a713b370) · [GitHub](https://github.com/iam-ansuman)
